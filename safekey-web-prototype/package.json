@@ -1,0 +1,15 @@
+{
+  "name": "safekey-web-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SAFEKEY (Safety Alert for Emergencies Keychain) interactive 5-page bilingual web prototype with SOS simulator and AI investigation log center.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}
